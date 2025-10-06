@@ -1,0 +1,51 @@
+Maxine Evergreen's Portfolio as of 2024-10-18 
+
+Apple Inc.: AAPL 
+100 shares 
+Purchase price: $165.27 
+Current  price: $188.35
+
+ 
+
+Tesla, Inc.: TSLA 
+250 shares 
+Purchase price: $190.93 
+Current  price: $182.75
+
+ 
+
+Marvell Technology, Inc,: MRVL 
+55 shares 
+Purchase price: $52.90 
+Current  price: $66.09
+
+ 
+
+Intuit Inc.: INTU 
+120 shares 
+Purchase price: $643.80 
+Current  price: $632.73
+
+ 
+
+Broadcom Inc.: AVGO 
+100 shares 
+Purchase price: $1263.67 
+Current  price: $1218.12
+
+ 
+
+Netflix, Inc.: NFLX 
+10 shares 
+Purchase price: $468.87 
+Current  price: $557.21
+
+ 
+
+Intel Corporation: INTC 
+20 shares 
+Purchase price: $31.52 
+Current  price: $42.54
+
+ 
+
